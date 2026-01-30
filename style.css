@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.header {
+    background: #0055a4;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+.header marquee {
+    font-size: 18px;
+}
+
+.logo-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background: #f4f4f4;
+}
+
+.logo img {
+    height: 60px;
+}
+
+nav a {
+    color: #0055a4;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.slider img {
+    width: 100%;
+    height: auto;
+}
+
+.main-section {
+    display: flex;
+    gap: 20px;
+    padding: 40px 0;
+}
+
+.event {
+    flex: 1;
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.heading {
+    color: #0055a4;
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.about-us {
+    padding: 40px 0;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.about-us img {
+    width: 40%;
+    border-radius: 8px;
+}
+
+.about-us div {
+    flex: 1;
+}
+
+.footer {
+    background: #333;
+    color: white;
+    padding: 40px 20px;
+    display: flex;
+    gap: 40px;
+    justify-content: space-around;
+}
+
+.footer a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .main-section, .about-us, .footer {
+        flex-direction: column;
+    }
+}
